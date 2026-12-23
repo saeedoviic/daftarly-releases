@@ -1,1 +1,6 @@
-{"versionCode":4,"versionName":"1.2","apkUrl":"https://github.com/saeedoviic/daftarly-releases/releases/download/v1.2/daftarly-1.2-arm64.apk","notes":""}
+{
+  "versionName": "1.3",
+  "versionCode": 5,
+  "apkUrl": "https://github.com/saeedoviic/daftarly-releases/releases/download/v1.3/daftarly-1.3-arm64.apk",
+  "notes": "اختيار العميل بقى قائمة بحث كبيرة وبيفتح خطوة الأصناف، دوسة على كارت الصنف كله بتختاره، وسرعة أعلى في شاشة الأصناف."
+}
