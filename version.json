@@ -1,6 +1,6 @@
 {
-  "versionName": "1.4.1",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/saeedoviic/daftarly-releases/releases/download/v1.4.1/daftarly-1.4.1-arm64.apk",
-  "notes": "إصلاح التحديث الداخلي، وقسم تارجت الشهر: تارجت لكل شركة، والمحقق بيتحسب تلقائيًا من فواتير الشهر بعد خصم المرتجعات."
+  "versionName": "1.5",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/saeedoviic/daftarly-releases/releases/download/v1.5/daftarly-1.5-arm64.apk",
+  "notes": "تطوير قسم التارجت: الشركات اللي ليها تارجت بس، تصفير شهري مع سجل للشهور والربع والسنة، وترتيب جديد للرئيسية."
 }
